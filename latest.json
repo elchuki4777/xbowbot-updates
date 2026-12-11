@@ -1,0 +1,10 @@
+{
+ "manifest": {
+  "version": "2.2",
+  "build": "915a1ef130f571d7",
+  "size": 37499910,
+  "sha256": "915a1ef130f571d70d71233eee05f7620553442189fa1d78648b3ef2cfe10574",
+  "url": "https://github.com/elchuki4777/xbowbot-updates/releases/download/app/payload.zip"
+ },
+ "signature": "oRMfba/NA4G2iEvAXMRqq2K8fBwqWRXc5ucpXGUAM9OExC5KtKXe/9UuJIfB+vRi9+tU93C13Tf2DBcQujp9Dg=="
+}
